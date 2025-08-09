@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Contact-Monika Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="Monika_Portfolio_icon.png" > 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+    </nav>
+    <style>
+        .content {
+            width: 40%;
+            max-width: 350px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 20px 10px;
+            border: 2px solid rgb(112, 0, 118);
+            border-radius: 20px;
+            background-color: rgba(255, 255, 255, 0.7);
+            box-shadow: 0 0 10px rgba(112, 0, 118, 0.4);
+            animation: jump-in 0.5s ease;
+        }
+
+        @keyframes jump-in {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .form-container {
+            max-width: 700px;
+            margin: 30px auto;
+            background: #3b013a;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(112, 0, 118, 0.4);
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            background: rgba(251, 165, 228, 0.948);
+            color: rgb(112, 0, 118);
+            border: 1px solid rgb(112, 0, 118);
+            border-radius: 5px;
+        }
+    </style>
+    </head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><span>Monika Theerthagiri</span></div>
+            <div class="links">
+                <div class="link"><a href="index.html">Home</a></div>
+                <div class="link"><a href="skills.html">Skills</a></div>
+                <div class="link"><a href="projects.html">Projects</a></div>
+                <div class="link"><a href="education.html">Education</a></div>
+                <div class="link"><a href="certificates.html">Certificates</a></div>
+                <div class="link"><a href="awards.html">Awards</a></div>
+                <div class="link contact-btn"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="education.html">Education</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="awards.html">Awards</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+        <section>
+            <div class="main-container" style="justify-content: center;">
+                <div class="content">
+                    <form id="gmailForm">
+                        <label>Your Name:</label>
+                        <input type="text" name="name" id="name" placeholder="Enter your name" required />
+
+                        <label>Your Email:</label>
+                        <input type="email" name="email" id="email" placeholder="Enter your email" required />
+
+                        <label>Your Message:</label>
+                        <textarea name="body" rows="5" id="message" placeholder="Write your message"
+                            required></textarea>
+
+                        <button type="submit">Send </button>
+                    </form>
+                    <p style="font-size: 0.9rem; color: rgb(112, 0, 118); margin-top: 10px;">
+                        After clicking "Send," your email app will open with your message. Please review and
+                        click "Send" to send your message.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <script>
+            document.querySelector("form").addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                let name = this.name.value;
+                let email = this.email.value;
+                let message = this.message.value;
+
+                let gmailLink = "https://mail.google.com/mail/?view=cm&fs=1" +
+                    "&to=monikatheerthagiri@gmail.com" +
+                    "&su=" + encodeURIComponent("Message from Portfolio") +
+                    "&body=" + encodeURIComponent("Name: " + name + "\nEmail: " + email + "\nMessage: " + message);
+
+                window.open(gmailLink, "_blank", "noopener noreferrer");
+            });
+        </script>
+        <script>
+            function hamburg() {
+                const navbar = document.querySelector(".dropdown")
+                navbar.style.transform = "translateY(0px)"
+            }
+            function cancel() {
+                const navbar = document.querySelector(".dropdown")
+                navbar.style.transform = "translateY(-500px)"
+            }
+        </script>
+    </body>
+
+</html>

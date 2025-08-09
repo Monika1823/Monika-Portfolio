@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Certificates-Monika Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="Monika_Portfolio_icon.png" > 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><span>Monika Theerthagiri</span></div>
+            <div class="links">
+                <div class="link"><a href="index.html">Home</a></div>
+                <div class="link"><a href="skills.html">Skills</a></div>
+                <div class="link"><a href="projects.html">Projects</a></div>
+                <div class="link"><a href="education.html">Education</a></div>
+                <div class="link"><a href="certificates.html">Certificates</a></div>
+                <div class="link"><a href="awards.html">Awards</a></div>
+                <div class="link contact-btn"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="education.html">Education</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="awards.html">Awards</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+   <section>
+    <h1 data-aos="zoom-in-right" data-aos-duration="500" data-aos-delay="400" style="text-align:center; margin-top:20px; color:rgb(112,0,118); text-shadow: 0 0 4px rgb(112, 0, 118);">Certificates</h1>
+    <div class="cards-container">
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+            <h3>100 Day's of Coding Series Challenge (Python programming Language)</h3>
+            <h4>Certificate of Achievement</h4>
+            <p>Successfully completed the coding challenge.</p>
+            <p><STRONG>Provided By:</STRONG> Talent Battle</p>
+            <p>Date: January 25, 2025</p>
+        </div>
+         <div class="card" data-aos="zoom-in" data-aos-delay="200">
+            <h3>UI Developer</h3>
+            <h4>Certificate of Recognition</h4>
+            <p>Successfully completed the UI Developer course with Grade "A" under Infosys Foundation Finishing School for Employability Program.</p>
+            <p><STRONG>Provided By:</STRONG> ICT Academy</p>
+            <p>Issued Date: October 28, 2024</p>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+            <h3>Front End Development - HTML</h3>
+            <h4>Certificate of Completion</h4>
+            <p>Successfully completed a free online Course on front end development - HTML.</p>
+            <p><STRONG>Provided By:</STRONG> Great Learning Academy</p>
+            <p>Date: August 2023</p>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+            <h3>Srinivasa Ramanujan Mathematical Competitions 2022-2023</h3>
+            <h4>Certificate of Participation</h4>
+            <p>Participated in the Level 3 National Level Engineering competion conducted by ISTE TamilNadu Section.</p>
+            <p><STRONG>Provided By:</STRONG> Indian Society for Technical Education (ISTE)</p>
+            <p>Academic year: 2022 - 2023</p>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+            <h3>Basics of Python</h3>
+            <h4>Course Completion Certificate</h4>
+            <p>Successfully completed basics of python Course.</p>
+            <p><STRONG>Provided By:</STRONG> Infosys SpringBoard</p>
+            <p>Date: August 22, 2024</p>
+        </div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+            <h3>Python Course</h3>
+            <h4>Certificate of Achievement</h4>
+            <p>Successfully completed the python Course.</p>
+            <p><STRONG>Provided By:</STRONG> GUVI (Google for Education Partner)</p>
+            <p>Date: July 15, 2023</p>
+        </div>
+    </div>
+</section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({offset:0});</script>
+    <script>
+        function hamburg(){document.querySelector(".dropdown").style.transform="translateY(0px)"}
+        function cancel(){document.querySelector(".dropdown").style.transform="translateY(-500px)"}
+    </script>
+</body>
+</html>

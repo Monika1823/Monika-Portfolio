@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Skills-Monika Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="Monika_Portfolio_icon.png" > 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><span>Monika Theerthagiri</span></div>
+            <div class="links">
+                <div class="link"><a href="index.html">Home</a></div>
+                <div class="link"><a href="skills.html">Skills</a></div>
+                <div class="link"><a href="projects.html">Projects</a></div>
+                <div class="link"><a href="education.html">Education</a></div>
+                <div class="link"><a href="certificates.html">Certificates</a></div>
+                <div class="link"><a href="awards.html">Awards</a></div>
+                <div class="link contact-btn"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="education.html">Education</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="awards.html">Awards</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+    <!-- Skills Section -->
+    <section>
+        <h1 data-aos="zoom-in-right" data-aos-duration="500" data-aos-delay="400" style="text-align:center; margin-top:20px; color:rgb(112,0,118); text-shadow: 0 0 4px rgb(112, 0, 118);">Skills</h1>
+        <div class="cards-container">
+            <div class="card" data-aos="zoom-out-left" data-aos-delay="200">
+                <h3>Python</h3>
+                <p>Strong understanding of Python Programming, with experience in solving problems and coding challenges.</p>
+            </div>
+            <div class="card" data-aos="zoom-out-left" data-aos-delay="100">
+                <h3>Git and GitHub</h3>
+                <p>Familiar with version control system ,using Git for managing code and Collaborating on projects through GitHub.</p>
+            </div>
+            <div class="card" data-aos="zoom-out-left">
+                <h3>Web Development</h3>
+                <p>Basic experience in creating responsive and user-friendly websites.</p>
+            </div> 
+            <div class="card" data-aos="zoom-out-left" data-aos-delay="300">
+                <h3>UI/UX Design</h3>
+                <p>Basic knowledge of UI and UX, creating easy and attractive designs for websites.</p>
+            </div>
+        </div>
+        <h1 data-aos="zoom-in-right" data-aos-duration="500" data-aos-delay="400" style="text-align:center; margin-top:20px; color:rgb(112,0,118); text-shadow: 0 0 4px rgb(112, 0, 118);">Interests</h1>
+        <div class="cards-container">
+            <div class="card" data-aos="zoom-out-left" data-aos-delay="200">
+                <h3>Chess</h3>
+                <p>I enjoy playing chess because it helps me think clearly and solve problems better.</p>
+            </div>
+            <div class="card" data-aos="zoom-out-left" data-aos-delay="100">
+                <h3>Music</h3>
+                <p>I love listening music because it helps me relax, feel good and keep my energy up.</p>
+            </div> 
+            <div class="card" data-aos="zoom-out-left">
+                <h3>Travel</h3>
+                <p>I like travelling to new places to explore different cultures and meet new people.</p>
+            </div>
+            <div class="card" data-aos="zoom-out-left" data-aos-delay="300">
+                <h3>Technology</h3>
+                <p>I am excited to learn about the latest technology new gadgets.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({offset:0});</script>
+    <script>
+        function hamburg(){document.querySelector(".dropdown").style.transform="translateY(0px)"}
+        function cancel(){document.querySelector(".dropdown").style.transform="translateY(-500px)"}
+    </script>
+</body>
+</html>

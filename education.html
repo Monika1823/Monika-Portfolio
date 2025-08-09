@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Education-Monika Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="Monika_Portfolio_icon.png" > 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><span>Monika Theerthagiri</span></div>
+            <div class="links">
+                <div class="link"><a href="index.html">Home</a></div>
+                <div class="link"><a href="skills.html">Skills</a></div>
+                <div class="link"><a href="projects.html">Projects</a></div>
+                <div class="link"><a href="education.html">Education</a></div>
+                <div class="link"><a href="certificates.html">Certificates</a></div>
+                <div class="link"><a href="awards.html">Awards</a></div>
+                <div class="link contact-btn"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="education.html">Education</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="awards.html">Awards</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section>
+    <h1 data-aos="zoom-in-right" data-aos-duration="500" data-aos-delay="400" style="text-align:center; margin-top:20px; color:rgb(112,0,118); text-shadow: 0 0 4px rgb(112, 0, 118);">Education</h1>
+    <div class="cards-container">
+        <div class="card" data-aos="flip-left">
+            <h3>B.E in Computer Science and Engineering</h3>
+            <p>Vivekanandha College of Technology For Women.<br/> Elayam palayam, Namakkal.<br/>Batch: 2021 - 2025 <br/>CGPA : 8.40 (84%)</p>
+        </div>
+        <div class="card" data-aos="flip-left" data-aos-delay="100">
+            <h3>Higher Secondary</h3>
+            <p>Municipal Girls Higher Secondary School.<br/> Karungal palayam, Erode.<br/>Batch: 2020 - 2021 <br/>Percentage : 91.31%</p>
+        </div>
+        <div class="card" data-aos="flip-left" data-aos-delay="100">
+            <h3>Secondary</h3>
+            <p>Municipal Girls Higher Secondary School.<br/> Karungal palayam, Erode.<br/>Batch: 2018 - 2019 <br/>Percentage : 88.60%</p>
+        </div>
+    </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({offset:0});</script>
+    <script>
+        function hamburg(){document.querySelector(".dropdown").style.transform="translateY(0px)"}
+        function cancel(){document.querySelector(".dropdown").style.transform="translateY(-500px)"}
+    </script>
+</body>
+</html>

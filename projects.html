@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Projects-Monika Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="Monika_Portfolio_icon.png" > 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><span>Monika Theerthagiri</span></div>
+            <div class="links">
+                <div class="link"><a href="index.html">Home</a></div>
+                <div class="link"><a href="skills.html">Skills</a></div>
+                <div class="link"><a href="projects.html">Projects</a></div>
+                <div class="link"><a href="education.html">Education</a></div>
+                <div class="link"><a href="certificates.html">Certificates</a></div>
+                <div class="link"><a href="awards.html">Awards</a></div>
+                <div class="link contact-btn"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="education.html">Education</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="awards.html">Awards</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section>
+    <h1 data-aos="zoom-in-right" data-aos-duration="500" data-aos-delay="400" style="text-align:center; margin-top:20px; color:rgb(112,0,118); text-shadow: 0 0 4px rgb(112, 0, 118);">Projects</h1>
+    <div class="cards-container">
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+            <h3>Portfolio Website</h3>
+            <ul style="list-style-type: square;">
+                <li>Designed and developed a fully responsive personal portfolio website using HTML, CSS, and JavaScript.</li><br/>
+                <li>Showcases my skills, projects, education, certificates, and contact information clearly.</li><br/>
+                <li>Optimized for all devices including mobile phones, tablets, laptops, and desktops.</li><br/>
+                <li>Includes a contact form that opens Gmail with pre-filled information for easy messaging.</li><br/>
+                <li>Integrated animations and interactive features to make the site engaging.</li><br/>
+                <li>Ensured the Website loads quickly for smooth navigation.</li><br/>
+                <li>Implemented SEO best practices to improve visibility on search engines.</li>
+            </ul>
+    
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+            <h3> Traffic Violation Prediction using Deep Learning based on Helmets with Number Plate Recognition</h3>
+            <ul style="list-style: square;">
+                <li>Used YOLO to detect if riders wear helmets in real-time from live camera feeds.</li><br/>
+                <li>Applied CNN and OCR to recognize and read vehicle number plates automatically.</li><br/>
+                <li>Automatically sent fine notifications via SMS to violators when helmets were not worn.</li><br/>
+                <li>Tracked fine payment status to manage number plate renewal or blocking.</li><br/>
+                <li>Sent alerts to vehicle owners and authorities for better traffic law enforcement.</li><br/>
+                <li>Improved road safety by encouraging helmet use and automating violation detection.</li>
+            </ul>
+        </div>
+    </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({offset:0});</script>
+    <script>
+        function hamburg(){document.querySelector(".dropdown").style.transform="translateY(0px)"}
+        function cancel(){document.querySelector(".dropdown").style.transform="translateY(-500px)"}
+    </script>
+</body>
+</html>

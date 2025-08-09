@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Awards-Monika Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="Monika_Portfolio_icon.png" > 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><span>Monika Theerthagiri</span></div>
+            <div class="links">
+                <div class="link"><a href="index.html">Home</a></div>
+                <div class="link"><a href="skills.html">Skills</a></div>
+                <div class="link"><a href="projects.html">Projects</a></div>
+                <div class="link"><a href="education.html">Education</a></div>
+                <div class="link"><a href="certificates.html">Certificates</a></div>
+                <div class="link"><a href="awards.html">Awards</a></div>
+                <div class="link contact-btn"><a href="contact.html">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="education.html">Education</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="awards.html">Awards</a>
+                <a href="contact.html">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section>
+        <h1 data-aos="zoom-in-right" data-aos-duration="500" data-aos-delay="400" style="text-align:center; margin-top:20px; color:rgb(112,0,118); text-shadow: 0 0 4px rgb(112, 0, 118);">Awards</h1>
+        <div class="cards-container">
+            <div class="card" data-aos="flip-up">
+                <h3>National Level Conference Presentation – Selvam College of Technology</h3>
+                <h4>Certificate of Participation</h4>
+                <p>Presented a paper titled "Traffic Violation Prediction Using Deep Learning Based on Helmets with Number Plate
+        Recognition" at the National Level Conference on Innovations in Information, Computing, and Artificial
+        Intelligence Technology (NCIICAIT 2K25) on 7th April 2025.</p>
+            </div>
+            <div class="card" data-aos="flip-up">
+                <h3>IIT Bombay FOSSEE Geospatial Mapathon 2024 (Edition IV)</h3>
+                <h4>Certificate of Championship</h4>
+                <p>Recognized as a "notable participant" in the IIT Bombay FOSSEE Geospatial Mapathon 2024, an initiative of the
+        FOSSEE Project under the National Mission on Education through ICT (NMEICT), in association with IIT Tirupati
+        Navavishkar I-Hub Foundation and other partners.</p>
+        <p><strong>Project Topic:</strong>Flood Prone Areas</p>
+            </div>
+            <div class="card" data-aos="flip-up">
+                <h3>IIT Bombay FOSSEE Mapathon 2023</h3>
+                <h4>Certificate of Participation</h4>
+                <p> Recognized as a "notable participant" in the IIT Bombay FOSSEE Mapathon 2023, an initiative of the FOSSEE Project
+        in association with IIT Tirupati and Tamil Nadu Skill Development Corporation.
+        Held on Feb 22 – May 6, 2023</p>
+                <p><strong>Project Topic:</strong>Statewise Healthcare Indicators</p>
+            </div>
+            <div class="card" data-aos="flip-up">
+                <h3>Anna University Sports Board Chennai–Zonal Tournaments 2023 & 2024</h3>
+                <h4>Certificate of Merit</h4>
+                <p>Awarded for securing a position in the Anna University Zonal Chess Tournament as a member of the
+        Vivekanandha College of Technology for Women team.</p><br/>
+                <ul style="list-style-type: square;">
+                    <li>second place in 2023-2024</li>
+                    <li>third place in 2022-2023</li>
+                </ul>
+            </div>
+        </div>
+        
+       
+    </section>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({ offset: 0 });</script>
+    <script>
+        function hamburg() { document.querySelector(".dropdown").style.transform = "translateY(0px)" }
+        function cancel() { document.querySelector(".dropdown").style.transform = "translateY(-500px)" }
+    </script>
+</body>
+
+</html>
