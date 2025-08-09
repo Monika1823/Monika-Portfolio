@@ -271,7 +271,7 @@ section {
     color: #333;
 }
 
-/* RESPONSIVE DESIGN */
+/* RESPONSIVE DESIGN 
 @media (max-width: 1024px) {
     .nav-container .links {
         display: none;
@@ -307,6 +307,76 @@ section {
         height: 2.5rem;
         font-size: 1.5rem;
     }
+    .cancel {
+        color: white;
+    }
+}
+
+@media (max-width: 480px) {
+    .content button {
+        min-width: 120px;
+        font-size: 0.9rem;
+        margin: 10px;
+    }
+    .social-links i {
+        width: 2.5rem;
+        height: 2.5rem;
+        font-size: 1.2rem;
+    }
+} */
+ /* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+    .nav-container .links {
+        display: none;
+    }
+    .hamburg {
+        display: block;
+    }
+}
+
+@media (max-width: 884px) {
+    body {
+        overflow-y: visible;
+    }
+    nav .logo {
+        position: absolute;
+        top: 16px;
+        left: 15px;
+        font-size: 1.5rem;
+    }
+
+    /* Fix the navbar position for mobile */
+    nav {
+        position: fixed;  /* This fixes the navbar at the top */
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 100;  /* Ensure it stays on top of other content */
+        background: rgba(255, 255, 255, 0.9);  /* Optional: Adds a background */
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Optional: Adds a subtle shadow */
+    }
+
+    .main-container {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+        margin-top: 10vh; /* Adds some space for the navbar */
+    }
+
+    .main-container .content {
+        width: 90%;
+    }
+
+    .main-container .image {
+        width: 80%;
+    }
+
+    .social-links i {
+        width: 2.5rem;
+        height: 2.5rem;
+        font-size: 1.5rem;
+    }
+
     .cancel {
         color: white;
     }
