@@ -393,7 +393,7 @@ section {
         height: 2.5rem;
         font-size: 1.2rem;
     }
-        section {
+    section {
         margin-top: 10vh; /* You can adjust this value based on your navbar height */
     }
 }
